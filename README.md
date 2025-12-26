@@ -23,7 +23,7 @@ While the Semantic Scholar API can be used without authentication, having an API
 Run the following command to add the Semantic Scholar MCP server to your project-scope Claude Code configuration:
 
 ```bash
-claude mcp add semantic-scholar-mcp -s project -e SEMANTIC_SCHOLAR_API_KEY="your-api-key-here" -- uv run --with "git+https://github.com/FujishigeTemma/semantic-scholar-mcp" semantic-scholar-mcp serve
+claude mcp add semantic-scholar-mcp -s project -e SEMANTIC_SCHOLAR_API_KEY="your-api-key-here" -- uv run --with "git+https://github.com/MilkClouds/semantic-scholar-mcp" semantic-scholar-mcp serve
 ```
 
 Or manually add it to your .mcp.json configuration file:
@@ -37,7 +37,7 @@ Or manually add it to your .mcp.json configuration file:
       "args": [
         "run",
         "--with",
-        "git+https://github.com/FujishigeTemma/semantic-scholar-mcp",
+        "git+https://github.com/MilkClouds/semantic-scholar-mcp",
         "semantic-scholar-mcp",
         "serve"
       ],
